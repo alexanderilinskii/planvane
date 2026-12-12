@@ -12,3 +12,12 @@ Java Native Access — JNA Contributors, Apache License 2.0
 https://github.com/java-native-access/jna
 Kotlin and kotlinx.coroutines — JetBrains, Apache License 2.0
 AndroidX and Jetpack Compose — The Android Open Source Project, Apache License 2.0
+
+Windows distributions include license notices in the licenses folder of the ZIP.
+Go, golang.org/x/sys, go-webview2, go-winloader, Microsoft WebView2 loader.
+https://go.dev/
+https://github.com/jchv/go-webview2
+https://github.com/jchv/go-winloader
+
+The accompanying Apache License applies to the listed Apache-licensed dependencies.
+Planvane's own application code and branding are separate from those dependencies.

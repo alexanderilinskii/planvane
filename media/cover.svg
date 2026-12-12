@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336">
+ <title>Planvane · From chat to calendar</title>
+ <defs>
+  <linearGradient id="ink" x2="1" y2=".4"><stop stop-color="#11132c"/><stop offset="1" stop-color="#292357"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#7776aa" opacity=".45"/></pattern>
+  <clipPath id="edge"><rect width="1200" height="336" rx="24"/></clipPath>
+ </defs>
+ <g clip-path="url(#edge)">
+  <rect width="1200" height="336" fill="url(#ink)"/><rect x="598" width="602" height="336" fill="url(#dots)"/>
+  <g transform="translate(62 62) scale(.8)">
+   <rect width="108" height="108" rx="30" fill="#6547f5"/>
+   <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(54 54) scale(1.37) translate(-54 -54)">
+    <path d="M31 52L46 68L72 38" stroke="white" stroke-width="10"/><path d="M64 69L78 53" stroke="#c1fd92" stroke-width="9"/>
+   </g>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+   <text x="173" y="130" fill="white" font-size="74" font-weight="700" letter-spacing="-3">Planvane</text>
+   <text x="64" y="217" font-size="38" font-weight="600" fill="white" letter-spacing="-1">From chat to calendar.</text>
+   <text x="65" y="262" font-size="24" fill="#c5c6e3">A personal planner that works offline.</text>
+   <g transform="translate(756 -8) rotate(8 179 175)">
+    <rect width="357" height="382" rx="34" y="28" fill="#f7f7fc"/>
+    <circle cx="46" cy="72" r="7" fill="#6347ef"/><text x="66" y="81" font-weight="700" font-size="25" fill="#1b1c34">Tomorrow</text>
+    <path d="M24 104H334M24 184H334M24 264H334" stroke="#dcdcef" stroke-width="2"/>
+    <g fill="#747391" font-size="16"><text x="26" y="136">09:00</text><text x="26" y="216">10:00</text><text x="26" y="296">11:00</text></g>
+    <rect x="92" y="116" width="236" height="53" rx="13" fill="#e7e4ff"/><text x="112" y="149" font-size="19" font-weight="600" fill="#5840cd">Review mockups</text>
+    <rect x="92" y="276" width="236" height="55" rx="13" fill="#c1fd92"/><text x="112" y="310" font-size="19" font-weight="600" fill="#214134">Team call</text>
+   </g>
+   <g transform="rotate(-6 802 201)">
+    <path d="M621 155H950Q976 155 976 181V219Q976 243 950 243H657L629 263L630 243Q602 243 602 219V180Q602 155 621 155Z" fill="#674af3"/>
+    <text x="632" y="207" font-weight="600" font-size="23" fill="white">Team call tomorrow at 11?</text>
+   </g>
+  </g>
+ </g>
+</svg>
