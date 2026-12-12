@@ -1,4 +1,4 @@
-const cacheName = 'planvane-9d4d8b074d2c'
+const cacheName = 'planvane-6ee17bd95546'
 const files = ['./','index.html','app.js','style.css','icon-192.png','icon-512.png','app.webmanifest']
 self.addEventListener('install', e => e.waitUntil(caches.open(cacheName).then(c=>c.addAll(files)).then(()=>self.skipWaiting())))
 self.addEventListener('activate', e => e.waitUntil((async()=>{
