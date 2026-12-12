@@ -25,7 +25,8 @@ Every edition includes a small bilingual neural network that estimates task dura
 | Android 12+ · ARM64 | [Signed APK · 467 MiB](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-android-arm64.apk) | Install the APK. Share text from a chat or tap the microphone. |
 | iPhone and iPad | [Open in Safari](https://alexanderilinskii.github.io/planvane/) | Share → Add to Home Screen → Open as Web App → Add. |
 | iOS 17+ · developer build | [Unsigned IPA](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-ios-arm64-unsigned.ipa) | Requires Apple signing and provisioning before installation. For immediate use choose Safari above. |
-| macOS 13+ · Apple silicon and Intel | [Universal ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-macos-universal.zip) | Unzip and move Planvane to Applications. Use an up-to-date WebKit. |
+| Mac · recommended | [Open Planvane in Safari](https://alexanderilinskii.github.io/planvane/) | On macOS 14 or later, choose File → Add to Dock. [Apple guide](https://support.apple.com/en-us/104996) |
+| macOS 13+ · test build | [Universal ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-macos-universal.zip) | Apple has not notarized 1.2.0. macOS may block this build. If so, use the web app. |
 | Windows 10/11 · x64 | [Portable ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-windows-x64.zip) | Extract the archive and open Planvane.exe. Requires [Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
 | Modern browsers | [Launch web app](https://alexanderilinskii.github.io/planvane/) | Wait for the first online load before going offline. |
 

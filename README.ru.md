@@ -25,7 +25,8 @@
 | Android 12+ · ARM64 | [Подписанный APK · 467 МиБ](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-android-arm64.apk) | Установите APK. В чате выберите текст и нажмите «Поделиться» → Planvane. |
 | iPhone и iPad | [Открыть в Safari](https://alexanderilinskii.github.io/planvane/) | «Поделиться» → «На экран Домой» → «Открыть как веб-приложение» → «Добавить». |
 | iOS 17+ · для разработчиков | [Неподписанный IPA](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-ios-arm64-unsigned.ipa) | Перед установкой нужны подпись Apple и профиль подготовки. Сразу пользоваться можно через Safari. |
-| macOS 13+ · Apple silicon и Intel | [Универсальный ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-macos-universal.zip) | Распакуйте ZIP и перенесите Planvane в папку «Программы». Нужен актуальный WebKit. |
+| Mac · рекомендуемый вариант | [Открыть Planvane в Safari](https://alexanderilinskii.github.io/planvane/) | На macOS 14 и новее выберите «Файл» → «Добавить в Dock». [Инструкция Apple](https://support.apple.com/ru-ru/104996) |
+| macOS 13+ · сборка для тестирования | [Универсальный ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-macos-universal.zip) | У версии 1.2.0 нет нотарификации Apple. macOS может заблокировать запуск. В этом случае используйте веб-версию. |
 | Windows 10/11 · x64 | [Портативный ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-windows-x64.zip) | Распакуйте архив и запустите Planvane.exe. Нужен [Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
 | Современный браузер | [Открыть веб-версию](https://alexanderilinskii.github.io/planvane/) | При первом запуске дождитесь загрузки файлов с подключением к сети. |
 
