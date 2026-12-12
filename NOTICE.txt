@@ -13,6 +13,14 @@ https://github.com/java-native-access/jna
 Kotlin and kotlinx.coroutines — JetBrains, Apache License 2.0
 AndroidX and Jetpack Compose — The Android Open Source Project, Apache License 2.0
 
+The web edition ships the same two Vosk speech models repacked as tar.gz archives.
+vosk-browser 0.0.8 — Ciaran O’Reilly, Apache License 2.0
+https://github.com/ccoreilly/vosk-browser
+Planvane extracts the dedicated worker and adds download progress and an explicit final-result event.
+Manrope — The Manrope Project Authors, SIL Open Font License 1.1
+https://github.com/googlefonts/manrope
+See docs/Manrope-OFL.txt for the complete font license.
+
 Windows distributions include license notices in the licenses folder of the ZIP.
 Go, golang.org/x/sys, go-webview2, go-winloader, Microsoft WebView2 loader.
 https://go.dev/

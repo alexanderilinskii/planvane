@@ -3,9 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#6446e8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
-  <title>Planvane</title>
+  <meta name="theme-color" content="#6047e8">
+  <meta name="description" content="Turn voice notes and messages into a daily schedule. Try Planvane in English or Russian. No account required.">
+  <meta property="og:title" content="Planvane · Voice-first day planner">
+  <meta property="og:description" content="Speak your tasks, review your day and find time for what matters. A private, interactive planner with on-device speech recognition.">
+  <meta property="og:image" content="https://alexanderilinskii.github.io/planvane/preview.png">
+  <meta property="og:url" content="https://alexanderilinskii.github.io/planvane/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Planvane. Speak your tasks. Plan your day.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Planvane · Voice-first day planner</title>
   <link rel="icon" href="icon-192.png">
   <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="manifest" href="app.webmanifest">
@@ -14,14 +23,31 @@
 </head>
 <body>
 <div id="shell">
-<header><a class="brand" href="./" id="home"><img alt="" src="icon-192.png" width="36" height="36">Planvane</a>
-<div class="tools"><button id="today"></button><button id="search"></button><button id="lang"></button></div></header>
-<div class="layout">
-<aside><nav id="sections"></nav><div id="mini"></div><div id="summary"></div><footer id="info"></footer></aside>
-<main><div class="title"><div><p id="eyebrow"></p><h1 id="heading"></h1></div><div id="switcher"></div></div>
-<div id="filter"></div><div id="dates"></div><div id="list"></div>
-<div id="dock"><button id="new"></button></div></main>
-</div>
+  <aside>
+    <div class="brandrow">
+      <a class="brand" href="./" id="home"><img alt="" src="icon-192.png" width="34" height="34">Planvane</a>
+
+    </div>
+    <nav id="sections"></nav>
+    <div id="mini"></div>
+    <div id="groups"></div>
+    <footer id="info"></footer>
+  </aside>
+  <main>
+    <header>
+      <div class="caption"><h1 id="heading"></h1><div id="demo"></div></div>
+      <div class="right"><button id="today"></button><div id="switcher"></div><div class="tools"><button id="search"></button><button id="lang"></button></div></div>
+    </header>
+    <div class="workspace">
+      <div id="agenda">
+        <div id="filter"></div><div id="dates"></div>
+        <div id="dock"><button id="new"></button><div id="mic"></div></div>
+        <div id="quick"></div>
+        <div id="list"></div>
+      </div>
+      <div id="insights"><div id="plan"></div><div id="summary"></div><div id="tip"></div></div>
+    </div>
+  </main>
 </div>
 <dialog id="modal" aria-labelledby="dialog-title"><div class="title"><h2 id="dialog-title"></h2><button id="close"></button></div><div id="editor"></div></dialog>
 <div id="status" role="status" hidden></div>

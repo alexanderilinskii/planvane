@@ -8,6 +8,12 @@ A teammate asks for a call. You save the message, then forget to put it on the c
 
 Planvane finds the time, duration and project. If the call overlaps another task, pick a free slot. Still waiting for a date? Keep it in the inbox.
 
+## Try the web demo
+
+[Open the interactive calendar](https://alexanderilinskii.github.io/planvane/). Check off a task, switch to the week view or choose **Plan my day** and try a sample. Hide the demo with **×** or save your first task to start a personal schedule.
+
+Tap the **microphone** to dictate a task or a whole day. Choose the interface language first. The initial download is about 46 MB for English or 51 MB for Russian. Start recording, allow microphone access, and say “next task” between items. Tap **Done** and review the text. Recognition runs in your browser. Planvane sends no audio to a server. The browser can clear downloaded models when storage is low.
+
 ## Plan my day
 
 Choose **Plan my day** on a day in the calendar. Leave the box empty to organize existing tasks or describe your day in English or Russian.
