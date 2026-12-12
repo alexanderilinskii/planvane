@@ -1,6 +1,6 @@
 ![Planvane — из переписки в календарь](media/cover.svg)
 
-<p align="center"><b><a href="https://alexanderilinskii.github.io/planvane/">Открыть Planvane</a> &nbsp; · &nbsp; <a href="https://github.com/alexanderilinskii/planvane/releases/latest">Скачать</a> &nbsp; · &nbsp; <a href="README.md">English</a></b></p>
+<p align="center"><b><a href="https://alexanderilinskii.github.io/planvane/">Открыть Planvane</a> &nbsp; · &nbsp; <a href="https://github.com/alexanderilinskii/planvane/releases/latest">Скачать</a> &nbsp; · &nbsp; <a href="https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg">Mac · DMG 1.2.1 (тест)</a> &nbsp; · &nbsp; <a href="README.md">English</a></b></p>
 
 Коллега предлагает созвониться. Вы пересылаете сообщение себе, а через день оно теряется в переписке. **Planvane** помогает сразу положить задачу в календарь.
 
@@ -26,17 +26,19 @@
 
 ## Как установить
 
-| Платформа | Версия 1.2.0 | Первые шаги |
+**На Mac** используйте Safari для диктовки или установите [тестовую сборку из DMG](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg) для системных напоминаний. У каждой версии свой календарь. macOS может заблокировать запуск тестовой сборки. [Инструкция по установке](https://github.com/alexanderilinskii/planvane/releases/tag/v1.2.1-mac-preview.1)
+
+| Платформа | Скачать | Первые шаги |
 | --- | --- | --- |
 | Android 12+ · ARM64 | [Подписанный APK · 467 МиБ](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-android-arm64.apk) | Установите APK. В чате выберите текст и нажмите «Поделиться» → Planvane. |
 | iPhone и iPad | [Открыть в Safari](https://alexanderilinskii.github.io/planvane/) | «Поделиться» → «На экран Домой» → «Открыть как веб-приложение» → «Добавить». |
 | iOS 17+ · для разработчиков | [Неподписанный IPA](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-ios-arm64-unsigned.ipa) | Перед установкой нужны подпись Apple и профиль подготовки. Сразу пользоваться можно через Safari. |
 | Mac · рекомендуемый вариант | [Открыть Planvane в Safari](https://alexanderilinskii.github.io/planvane/) | На macOS 14 и новее выберите «Файл» → «Добавить в Dock». [Инструкция Apple](https://support.apple.com/ru-ru/104996) |
-| macOS 13+ · сборка для тестирования | [Универсальный ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-macos-universal.zip) | У версии 1.2.0 нет нотарификации Apple. macOS может заблокировать запуск. В этом случае используйте веб-версию. |
+| macOS 13+ · Apple silicon и Intel | [**DMG 1.2.1 · тестовая сборка**](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg) | Перетащите Planvane в «Программы», извлеките образ и запустите установленное приложение. Нет нотарификации Apple. [Первый запуск](https://github.com/alexanderilinskii/planvane/releases/tag/v1.2.1-mac-preview.1) · [SHA-256](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg.sha256) |
 | Windows 10/11 · x64 | [Портативный ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-windows-x64.zip) | Распакуйте архив и запустите Planvane.exe. Нужен [Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
 | Современный браузер | [Открыть веб-версию](https://alexanderilinskii.github.io/planvane/) | При первом запуске дождитесь загрузки файлов с подключением к сети. |
 
-Это ранняя версия. У приложения для Mac локальная подпись, проверку Apple оно не проходило. У программы для Windows нет цифровой подписи. Если система блокирует запуск, воспользуйтесь [веб-версией](https://alexanderilinskii.github.io/planvane/). Для всех четырёх файлов есть [контрольные суммы SHA-256](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/SHA256SUMS).
+Это ранняя версия. У приложения для Mac локальная подпись, проверку Apple оно не проходило. У программы для Windows нет цифровой подписи. Если система блокирует запуск, воспользуйтесь [веб-версией](https://alexanderilinskii.github.io/planvane/). Для файлов версии 1.2.0 есть [контрольные суммы SHA-256](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/SHA256SUMS).
 
 ## Расписание на день, неделю и месяц
 

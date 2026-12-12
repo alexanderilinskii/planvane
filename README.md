@@ -1,6 +1,6 @@
 ![Planvane — From chat to calendar](media/cover.svg)
 
-<p align="center"><b><a href="https://alexanderilinskii.github.io/planvane/">Open Planvane</a> &nbsp; · &nbsp; <a href="https://github.com/alexanderilinskii/planvane/releases/latest">Download</a> &nbsp; · &nbsp; <a href="README.ru.md">По-русски</a></b></p>
+<p align="center"><b><a href="https://alexanderilinskii.github.io/planvane/">Open Planvane</a> &nbsp; · &nbsp; <a href="https://github.com/alexanderilinskii/planvane/releases/latest">Download</a> &nbsp; · &nbsp; <a href="https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg">Mac · DMG 1.2.1 (preview)</a> &nbsp; · &nbsp; <a href="README.ru.md">По-русски</a></b></p>
 
 A teammate asks for a call. You save the message, then forget to put it on the calendar. **Planvane** turns that message into a draft you can check in a few seconds.
 
@@ -26,17 +26,19 @@ Every edition includes a small bilingual neural network that estimates task dura
 
 ## Get Planvane
 
-| Platform | Version 1.2.0 | Getting started |
+**On Mac** use Safari for dictation or install the [DMG preview](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg) for system reminders. Each edition has its own calendar. Gatekeeper may block the preview. [Installation instructions](https://github.com/alexanderilinskii/planvane/releases/tag/v1.2.1-mac-preview.1)
+
+| Platform | Download | Getting started |
 | --- | --- | --- |
 | Android 12+ · ARM64 | [Signed APK · 467 MiB](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-android-arm64.apk) | Install the APK. Share text from a chat or tap the microphone. |
 | iPhone and iPad | [Open in Safari](https://alexanderilinskii.github.io/planvane/) | Share → Add to Home Screen → Open as Web App → Add. |
 | iOS 17+ · developer build | [Unsigned IPA](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-ios-arm64-unsigned.ipa) | Requires Apple signing and provisioning before installation. For immediate use choose Safari above. |
 | Mac · recommended | [Open Planvane in Safari](https://alexanderilinskii.github.io/planvane/) | On macOS 14 or later, choose File → Add to Dock. [Apple guide](https://support.apple.com/en-us/104996) |
-| macOS 13+ · test build | [Universal ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-macos-universal.zip) | Apple has not notarized 1.2.0. macOS may block this build. If so, use the web app. |
+| macOS 13+ · Apple silicon and Intel | [**DMG 1.2.1 · preview**](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg) | Drag Planvane into Applications. Eject the image and open the installed app. This preview lacks Apple notarization. [First launch](https://github.com/alexanderilinskii/planvane/releases/tag/v1.2.1-mac-preview.1) · [SHA-256](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.1-mac-preview.1/Planvane-1.2.1-macos-universal-preview.dmg.sha256) |
 | Windows 10/11 · x64 | [Portable ZIP](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/Planvane-1.2.0-windows-x64.zip) | Extract the archive and open Planvane.exe. Requires [Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
 | Modern browsers | [Launch web app](https://alexanderilinskii.github.io/planvane/) | Wait for the first online load before going offline. |
 
-These are early builds. The Mac app has a local signature only and is not notarized. The Windows app is unsigned. If your OS blocks either, use the [web app](https://alexanderilinskii.github.io/planvane/). [SHA-256 checksums](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/SHA256SUMS) are available for all four downloads.
+These are early builds. The Mac app has a local signature only and is not notarized. The Windows app is unsigned. If your OS blocks either, use the [web app](https://alexanderilinskii.github.io/planvane/). [SHA-256 checksums](https://github.com/alexanderilinskii/planvane/releases/download/v1.2.0/SHA256SUMS) cover the four 1.2.0 downloads.
 
 ## One day at a time
 
