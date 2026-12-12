@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a problem with Planvane
+body:
+  - type: markdown
+    attributes:
+      value: Please use a fictional message and remove personal data from images.
+  - type: input
+    id: environment
+    attributes:
+      label: Platform, OS and Planvane version
+      placeholder: Android 16, Planvane 1.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

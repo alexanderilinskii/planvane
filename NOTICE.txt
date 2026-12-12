@@ -1,0 +1,14 @@
+Planvane ships the following software and unmodified model files.
+Releases: https://github.com/alexanderilinskii/planvane
+Qwen3-0.6B — Qwen Team. Apache License 2.0
+https://huggingface.co/Qwen/Qwen3-0.6B
+INT4 conversion — LiteRT Community, Apache License 2.0
+https://huggingface.co/litert-community/Qwen3-0.6B
+LiteRT-LM — Google AI Edge, Apache License 2.0
+https://github.com/google-ai-edge/LiteRT-LM
+Vosk API, vosk-model-small-en-us-0.15 and vosk-model-small-ru-0.22 — Alpha Cephei, Apache License 2.0
+https://alphacephei.com/vosk/
+Java Native Access — JNA Contributors, Apache License 2.0
+https://github.com/java-native-access/jna
+Kotlin and kotlinx.coroutines — JetBrains, Apache License 2.0
+AndroidX and Jetpack Compose — The Android Open Source Project, Apache License 2.0
